@@ -1,0 +1,14 @@
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\bin\Debug\net8.0\Assignment1 Adv C#.exe
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\bin\Debug\net8.0\Assignment1 Adv C#.deps.json
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\bin\Debug\net8.0\Assignment1 Adv C#.runtimeconfig.json
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\bin\Debug\net8.0\Assignment1 Adv C#.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\bin\Debug\net8.0\Assignment1 Adv C#.pdb
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.AssemblyInfoInputs.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.AssemblyInfo.cs
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.csproj.CoreCompileInputs.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\refint\Assignment1 Adv C#.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.pdb
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\Assignment1 Adv C#.genruntimeconfig.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment1 Adv C#\Assignment1 Adv C#\obj\Debug\net8.0\ref\Assignment1 Adv C#.dll
